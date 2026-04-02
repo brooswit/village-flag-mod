@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+*.class
+run/
+*.iml
+*.ipr
+*.iws
+.idea/
+eclipse/
